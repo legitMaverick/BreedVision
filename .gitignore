@@ -1,0 +1,33 @@
+# Datasets
+dataset/
+datasets/
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset archives
+*.zip
+*.tar.gz
+
+# Private files
+.env
+feedback_log.jsonl
+
+# Backup files
+main_backup.py
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
